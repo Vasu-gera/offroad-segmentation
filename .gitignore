@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Large Files - Exclude from Git
+Offroad_Segmentation_Training_Dataset/
+Offroad_Segmentation_testImages/
+synthetic_diverse_500/
+synthetic_ultra_diverse_300/
+*.pth
+MODELS TRAINED/
+predictions_final/
+ENV_SETUP/
+
+# OS
+.DS_Store
+Thumbs.db
