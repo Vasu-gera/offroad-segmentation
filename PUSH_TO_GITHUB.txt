@@ -1,0 +1,48 @@
+# Complete GitHub Push Commands for telecatro
+
+## Run these commands in PowerShell (in order):
+
+# 1. Install Git LFS
+git lfs install
+
+# 2. Track the model file
+git lfs track "segmentation_head_final.pth"
+
+# 3. Add all files
+git add .gitattributes
+git add .
+
+# 4. Commit (if you haven't set your name/email yet, do that first)
+git commit -m "Initial commit: Off-road segmentation project with final model"
+
+# 5. Add remote repository
+git remote add origin https://github.com/vasu-gera/offroad-segmentation.git
+
+# 6. Push to GitHub
+git branch -M main
+git push -u origin main
+
+## Before Step 4: Set Your Identity (if not done)
+# git config --global user.name "Your Name"
+# git config --global user.email "your.email@example.com"
+
+## Your Repository Will Be At:
+# https://github.com/vasu-gera/offroad-segmentation
+
+## What Gets Uploaded:
+# ✅ All Python scripts (~100KB)
+# ✅ Documentation (README, reports) (~35KB)
+# ✅ Final model (38MB via Git LFS)
+# ❌ Datasets (excluded - too large)
+# ❌ Old models (excluded)
+
+## After Pushing:
+# 1. Go to https://github.com/vasu-gera/offroad-segmentation
+# 2. Add description: "AI semantic segmentation for autonomous off-road navigation"
+# 3. Add topics: deep-learning, semantic-segmentation, pytorch, computer-vision
+# 4. Star your repository!
+
+## If You Get Authentication Error:
+# Use Personal Access Token instead of password
+# Create at: https://github.com/settings/tokens
+# Select scope: repo (full control)

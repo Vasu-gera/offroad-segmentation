@@ -24,8 +24,10 @@ Offroad_Segmentation_Training_Dataset/
 Offroad_Segmentation_testImages/
 synthetic_diverse_500/
 synthetic_ultra_diverse_300/
-*.pth
+
+# Exclude old models, but keep final model
 MODELS TRAINED/
+# segmentation_head_final.pth will be tracked with Git LFS
 predictions_final/
 ENV_SETUP/
 
