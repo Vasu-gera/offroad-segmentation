@@ -490,7 +490,7 @@ For questions or issues:
 1. Check this README first
 2. Review `final_report.md` for technical details
 3. Inspect training logs in console output
-4. Contact: [Your Email]
+4. Contact: vasugera91@gmail.com
 
 ---
 
